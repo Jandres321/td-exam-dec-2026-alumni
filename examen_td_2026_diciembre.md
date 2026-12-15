@@ -138,7 +138,7 @@ D) ConfigMap
 * C) `Histogram` almacena únicamente cadenas de texto de los logs.
 * D) `Summary` elimina la necesidad de calcular percentiles.
 
-**Respuestas correctas:**A B C
+**Respuestas correctas:**A B
 
 ---
 
