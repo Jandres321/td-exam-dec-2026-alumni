@@ -16,8 +16,8 @@ spec:
     spec:
       containers:
         - name: api-gw
-          image: [placeholder]
-          imagePullPolicy: IfNotPresent
+          image: gcr.io/imat-td-2026-202305100/api-gw:latest
+          imagePullPolicy: Always
           ports:
             - name: http
               containerPort: 8080
@@ -30,13 +30,13 @@ spec:
               readOnly: true
           readinessProbe:
             httpGet:
-              path: [placeholder]
+              path: /health
               port: 8080
             initialDelaySeconds: 5
             periodSeconds: 5
           livenessProbe:
             httpGet:
-              path: [placeholder]
+              path: /live
               port: 8080
             initialDelaySeconds: 15
             periodSeconds: 10
