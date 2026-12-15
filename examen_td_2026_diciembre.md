@@ -93,7 +93,7 @@ B) TCP Socket
 C) ICMP Ping  
 D) Exec  
 
-**Respuestas correctas:**A B D
+**Respuestas correctas:**A B
 
 ---
 
